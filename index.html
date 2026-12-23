@@ -6,38 +6,181 @@
 <title>Esma Dossier</title>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<style>
+  /* Homepage-only layout & typography upgrades */
+  .hello {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 6vw;
+    margin: 0 5vw;
+    padding: 64px 0 72px;
+    border-bottom: 1px solid rgba(233, 232, 230, .22);
+  }
+  .hello-copy {
+    flex: 1 1 54%;
+    max-width: 62ch;
+  }
+  .eyebrow {
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: var(--grey);
+    margin-bottom: 24px;
+  }
+  .hero-lead {
+    font-size: clamp(26px, 3vw, 38px);
+    font-weight: 600;
+    line-height: 1.25;
+    color: var(--white);
+    max-width: 28ch;
+  }
+  .show {
+    flex: 0 0 38%;
+    min-width: 0;
+  }
+  .show .slides {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16/10;
+    background: #0d0d0c;
+    border: 1px solid rgba(233, 232, 230, .22);
+    border-radius: 6px;
+    overflow: hidden;
+  }
+  .hello .caption {
+    font-size: 14px;
+    color: var(--grey);
+    margin-top: 12px;
+    text-align: right;
+  }
+
+  .aboutme {
+    display: grid;
+    grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+    gap: 6vw;
+    align-items: start;
+    margin: 0 5vw;
+    padding: 56px 0 48px;
+  }
+  .aboutme .about-text {
+    font-size: 19px;
+    line-height: 1.65;
+    color: var(--white);
+    max-width: 46ch;
+  }
+  .meta-list {
+    list-style: none;
+    display: grid;
+    gap: 20px;
+    border-left: 1px solid rgba(233, 232, 230, .2);
+    padding-left: 28px;
+  }
+  .meta-list li {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+  }
+  .meta-list .label {
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    color: var(--grey);
+  }
+  .meta-list .value {
+    font-size: 16px;
+    color: var(--white);
+  }
+
+  .reach {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 14px 36px;
+    margin: 24px 5vw 64px;
+    padding-top: 28px;
+    border-top: 1px solid rgba(233, 232, 230, .22);
+    font-size: 16px;
+    font-weight: 600;
+  }
+  .reach span {
+    margin-right: auto;
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--white);
+  }
+
+  @media (max-width: 760px) {
+    .hello {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 36px;
+      padding: 40px 0 48px;
+    }
+    .show {
+      flex: none;
+      width: 100%;
+    }
+    .hello .caption {
+      text-align: left;
+    }
+    .aboutme {
+      grid-template-columns: 1fr;
+      gap: 32px;
+      padding: 40px 0 28px;
+    }
+    .meta-list {
+      border-left: 0;
+      border-top: 1px solid rgba(233, 232, 230, .2);
+      padding-left: 0;
+      padding-top: 24px;
+    }
+  }
+</style>
 </head>
 <body class="locked">
 <div class="intro"><div class="core">
-<div class="info top"><div id="location">LONDON</div><div id="date">04.2026</div></div>
+<div class="info top"><div id="location">LONDON</div><div id="date">12.2026</div></div>
 <div class="logo"><h1>Esma</h1><p>DOSSIER</p></div>
 <div class="info bottom"><div id="status">ONGOING</div><div id="collection">DIGITAL PORTFOLIO</div></div>
 </div></div>
 
-<nav><a href="index.html" class="mark">Esmas Dossier</a><div><a href="code.html">code</a><a href="edits.html">edits</a><a href="drawings.html">drawings</a><a href="contact.html">contact</a></div></nav>
-<div class="hello">
-  <p>hi im esma ! i am a 2nd year comp sci undergraduate @ city st georges, deeply intrigued by the intersection of technology and creativity - actively exploring where code meets art and design !!</p>
+<nav><a href="index.html" class="mark">Esma's Dossier</a><div><a href="code.html">code</a><a href="edits.html">edits</a><a href="drawings.html">drawings</a><a href="contact.html">contact</a></div></nav>
+
+<section class="hello">
+  <div class="hello-copy">
+    <p class="eyebrow">Student | Aspiring Creative Technologist</p>
+    <p class="hero-lead">hi, i’m esma! a 2nd-year computer science student at city st george’s exploring the intersection of creativity and coding.</p>
+  </div>
   <div class="show">
     <div class="slides">
       <img class="on" src="atelier.gif" alt="atelier project">
       <img src="atelierimg.jpg" alt="atelier screenshot">
-      <img src="atelier.gif" alt="atelier project">
     </div>
-    <p class="caption">my current project im working on! check it out in <a href="code.html">#code</a></p>
+    <p class="caption">currently building: atelier! a video editing &amp; photobooth website, see it in <a href="code.html">#code</a></p>
   </div>
-</div>
+</section>
 
-<div class="aboutme">
-  <p>i’m a london-based creative with a foundation in computer science that started with my btec. i’m currently studying c++ and object-oriented analysis, getting into creative coding with p5.js, and exploring after effects for video editing. anything creative and visual is what drives me !</p>
-</div>
+<section class="aboutme">
+  <p class="about-text">i’m a london-based creative with a computing background that started with my btec. right now i’m studying c++ and object-oriented analysis, experimenting with p5.js, and learning after effects for video editing. anything visual and interactive is what drives me.</p>
+  <ul class="meta-list">
+    <li><span class="label">Currently</span><span class="value">BSc Computer Science, Year 2</span></li>
+    <li><span class="label">Focus</span><span class="value">Creative coding, visual design &amp; motion</span></li>
+    <li><span class="label">Tools</span><span class="value">C++, Java, HTML/CSS/JS, p5.js, After Effects</span></li>
+  </ul>
+</section>
 
-<div class="reach">
+<footer class="reach">
   <span>get in touch</span>
   <a href="mailto:esmaerdel@hotmail.com">email</a>
   <a href="https://www.linkedin.com/in/eesma/">linkedin</a>
   <a href="https://github.com/esmae1">github</a>
   <a href="cv.pdf" target="_blank">cv</a>
-</div>
+</footer>
 
 <script src="script.js"></script>
 </body>
